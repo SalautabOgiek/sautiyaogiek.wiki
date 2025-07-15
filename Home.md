@@ -1,4 +1,4 @@
-## The Ogiek of Mau Forest: Indigenous Sovereignty, Environmental Justice, and Digital Futures
+### The Ogiek of Mau Forest: Indigenous Sovereignty, Environmental Justice, and Digital Futures
 
 Welcome to the sautiyaogiek wiki!
 
